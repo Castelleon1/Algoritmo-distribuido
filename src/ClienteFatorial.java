@@ -18,12 +18,12 @@ public class ClienteFatorial {
         Scanner teclado = new Scanner(System.in);
 
         System.out.println("=== MAQUINA 2 (NO TRABALHADOR) ===");
-        System.out.print("Digite o IP do Servidor (ou aperte ENTER para 127.0.0.1): ");
+        System.out.print("Digite o IP do Servidor (ou aperte ENTER para 255.12.170.171): ");
         String ipServidor = teclado.nextLine().trim();
 
         // Se apertar apenas Enter, usa localhost para rodar na mesma máquina
         if (ipServidor.isEmpty()) {
-            ipServidor = "127.0.0.1";
+            ipServidor = "172.12.175.16";
         }
 
         System.out.println("\nConectando em " + ipServidor + ":" + porta + "...");
